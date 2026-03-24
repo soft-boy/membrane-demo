@@ -105,7 +105,7 @@ function App() {
                 placeholder="integrationName (e.g. zendesk)"
               />
               <Button onClick={handleOpenNewConnection}>
-                Connect
+                Connections
               </Button>
             </div>
           </CardContent>
